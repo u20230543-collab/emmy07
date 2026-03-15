@@ -1,0 +1,64 @@
+body {
+    
+
+    font-family: "Lucida Console", "Courier New", monospace;
+    background-color: #e8eef5;
+}
+
+
+.p3 {
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+
+/* Caja del título */
+.caja1 {
+    background-image: url(../fotos/play-1200x250.jpg);
+    background-size: cover;
+    background-position: center;
+
+    margin: 30px;
+    border: 5px solid #ff0000;
+    padding: 60px;
+
+    text-align: center;
+    font-size: 77px;
+    color: white;
+}
+
+/* Caja del concepto */
+.caja2 {
+    background-color: #9fabf9;
+
+    margin: 30px;
+    border: 4px dashed #0c0041;
+    padding: 30px;
+
+    color: #000000;
+    font-size: 18px;
+    letter-spacing: 10px;
+    text-align: center;
+}
+
+/* Caja del nombre */
+.caja3 {
+    background-color: #d5ebf5;
+
+    margin: 30px;
+    border: 4px dashed #000138;
+    padding: 25px;
+
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #000402;
+    text-align: center;
+}
+
+img {
+    border: solid;
+    border-radius: 50px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 25%;
+}
